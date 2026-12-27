@@ -20,7 +20,7 @@ Two compass bars for your HUD, both with waypoints, elevation arrows and an auto
 <a href="https://github.com/gstemmelin/EldenCraft-Compass"><img src="assets/eldencraft-compass.png" width="100%" alt="EldenCraft Compass"></a>
 
 <p>
-  <a href="https://github.com/gstemmelin/EldenCraft-Compass/releases"><img src="https://img.shields.io/badge/download-releases-C9A24B?style=flat-square" alt="Download from the releases page"></a>
+  <a href="https://github.com/gstemmelin/EldenCraft-Compass/releases"><img src="" alt="Download from the releases page"></a>
   <img src="https://img.shields.io/badge/Minecraft-1.20.1%20%7C%201.21.1%20%7C%2026.2-3A3A3A?style=flat-square" alt="Minecraft 1.20.1, 1.21.1 and 26.2">
   <img src="https://img.shields.io/badge/Fabric%20%7C%20NeoForge%20%7C%20Forge-3A3A3A?style=flat-square" alt="Fabric, NeoForge and Forge">
   <a href="https://github.com/gstemmelin/EldenCraft-Compass/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-3A3A3A?style=flat-square" alt="MIT license"></a>
