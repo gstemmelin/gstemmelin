@@ -39,14 +39,6 @@ Two compass bars for your HUD, both with waypoints, elevation arrows and an auto
 
 <a href="https://www.curseforge.com/minecraft/mc-mods/skyrim-compass"><img src="assets/skyrim-compass.png" width="100%" alt="Skyrim Compass: a compass bar with colored waypoints"></a>
 
-<p>
-  <a href="https://www.curseforge.com/minecraft/mc-mods/skyrim-compass/files"><img src="https://img.shields.io/badge/download-v1.0.0-8E96A6?style=flat-square" alt="Download version 1.0.0"></a>
-  <img src="https://img.shields.io/badge/Minecraft-26.2-3A3A3A?style=flat-square" alt="Minecraft 26.2">
-  <img src="https://img.shields.io/badge/Fabric-3A3A3A?style=flat-square" alt="Fabric">
-  <img src="https://img.shields.io/badge/license-MIT-3A3A3A?style=flat-square" alt="MIT license">
-</p>
-
-
 ## FUSION
 
 <a href="https://fusion-clo.vercel.app/"><img src="assets/fusion.png" width="100%" alt="FUSION streetwear clothing"></a>
