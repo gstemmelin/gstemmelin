@@ -4,10 +4,10 @@
 <img src="./banner.png" width="1280" height="320" alt="gstemmelin banner" />
 -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0F12,50:1B1813,100:2E2417&height=220&section=header&text=gstemmelin&fontSize=64&fontColor=E8C97E&fontAlignY=38&desc=Minecraft%20mods%20-%20Web%20-%20Offline%20tools&descSize=18&descAlignY=62" width="100%" alt="gstemmelin banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0A,55:171615,82:3D1411,100:D13B2E&height=220&section=header&text=gstemmelin&fontSize=64&fontColor=F2F0EA&fontAlignY=38&desc=Minecraft%20mods%20-%20Web%20-%20Offline%20tools&descSize=18&descAlignY=62" width="100%" alt="gstemmelin banner" />
 
 <a href="https://github.com/gstemmelin">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1200&color=E8C97E&center=true&vCenter=true&width=640&height=42&lines=Building+Minecraft+mods+in+Java;Making+practical+tools+in+Python;Creating+web+apps+with+Next.js+and+Supabase" alt="Animated intro text" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1200&color=F06458&center=true&vCenter=true&width=640&height=42&lines=Building+Minecraft+mods+in+Java;Making+practical+tools+in+Python;Creating+web+apps+with+Next.js+and+Supabase" alt="Animated intro text" />
 </a>
 
 </div>
@@ -69,4 +69,4 @@ Built with Next.js (`15`), React (`19`), TypeScript, Tailwind CSS (`4`), and Sup
   </a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E2417,50:1B1813,100:0F0F12&height=90&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D13B2E,18:3D1411,45:171615,100:0A0A0A&height=90&section=footer" width="100%" alt="" />
