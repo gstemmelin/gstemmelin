@@ -18,13 +18,13 @@ I'm **gstemmelin**, and I like building practical tools for gaming or solving sp
 I spend a good chunk of my time making Minecraft mods in Java, though I also build web projects and desktop utilities in Python.
 This profile collects the projects I publish as open source.
 
-## 🚀 Featured Projects
+## Featured Projects
 
 - 🧭 **[EldenCraft Compass](https://github.com/gstemmelin/EldenCraft-Compass)** — *Completed* · [![Release v0.1.0](https://img.shields.io/badge/Release-v0.1.0-E8C97E?style=flat-square&logo=github&logoColor=000000)](https://github.com/gstemmelin/EldenCraft-Compass/releases/tag/v0.1.0)
   Customizable client-side HUD compass for Minecraft (`1.20.1`, `1.21.1`, and `26.2`) with per-world and per-dimension waypoints, elevation arrows, 16 adaptive pixel-art icons, 3 dynamic themes, automatic death marker, and a visual HUD editor.
   Built with Java (`17`/`21`/`25`), Fabric, NeoForge, Forge, Gradle, Gson, and JUnit 5 (decoupled `core/` module, MIT license).
 
-## 🖤 FUSION — Streetwear Clothing
+## FUSION — Streetwear Clothing
 
 [![Visit FUSION](https://img.shields.io/badge/FUSION-Streetwear_Catalog-0A0A0A?style=for-the-badge&logo=vercel&logoColor=F2F0EA&labelColor=D13B2E)](https://fusion-clo.vercel.app/) [![Instagram @fusion.1nd](https://img.shields.io/badge/@fusion.1nd-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/fusion.1nd/)
 
@@ -34,7 +34,7 @@ I built and run the web catalog for **FUSION**, designed around a dark monochrom
 It features cascading categories and live search, a *New Arrivals* carousel with second-photo hover swap, a *Featured* showcase with interactive 3D-tilt cards, multi-photo galleries with zoom lightbox, and a newsletter signup.
 Built with Next.js (`15`), React (`19`), TypeScript, Tailwind CSS (`4`), and Supabase (PostgreSQL, Auth, Storage, RLS), deployed on Vercel *(source repo is private)*.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <p>
   <img src="https://skillicons.dev/icons?i=java,gradle,python,ts,nextjs,react,tailwind,supabase,postgres,sqlite,git,github,vercel" alt="Tech stack icons" />
@@ -49,13 +49,13 @@ Built with Next.js (`15`), React (`19`), TypeScript, Tailwind CSS (`4`), and Sup
   <img src="https://img.shields.io/badge/CTranslate2-3B82F6?style=flat-square&logoColor=FFFFFF" alt="CTranslate2" />
 </p>
 
-## 🔧 What I'm Working On
+## What I'm Working On
 
-- 🧩 Multi-loader migration for Minecraft mods with Stonecutter, NeoForge, and Forge.
-- 🌐 Web projects with Next.js, Tailwind CSS, and Supabase.
-- 📝 Local offline translation tools in Python.
+- Multi-loader migration for Minecraft mods with Stonecutter, NeoForge, and Forge.
+- Web projects with Next.js, Tailwind CSS, and Supabase.
+- Local offline translation tools in Python.
 
-## 📬 Contact
+## Contact
 
 <p align="left">
   <a href="https://www.curseforge.com/members/gst3mmelin/projects">
