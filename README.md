@@ -24,6 +24,16 @@ This profile collects the projects I publish as open source.
   Customizable client-side HUD compass for Minecraft (`1.20.1`, `1.21.1`, and `26.2`) with per-world and per-dimension waypoints, elevation arrows, 16 adaptive pixel-art icons, 3 dynamic themes, automatic death marker, and a visual HUD editor.
   Built with Java (`17`/`21`/`25`), Fabric, NeoForge, Forge, Gradle, Gson, and JUnit 5 (decoupled `core/` module, MIT license).
 
+## 🖤 FUSION — Streetwear Clothing
+
+[![Visit FUSION](https://img.shields.io/badge/FUSION-Streetwear_Catalog-0A0A0A?style=for-the-badge&logo=vercel&logoColor=F2F0EA&labelColor=D13B2E)](https://fusion-clo.vercel.app/) [![Instagram @fusion.1nd](https://img.shields.io/badge/@fusion.1nd-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/fusion.1nd/)
+
+> **Streetwear clothing & limited drops — catalog-only editorial web.**
+
+I built and run the web catalog for **FUSION**, designed around a dark monochrome aesthetic with terminal-inspired details, sharp edges, and mobile-first navigation.
+It features cascading categories and live search, a *New Arrivals* carousel with second-photo hover swap, a *Featured* showcase with interactive 3D-tilt cards, multi-photo galleries with zoom lightbox, and a newsletter signup.
+Built with Next.js (`15`), React (`19`), TypeScript, Tailwind CSS (`4`), and Supabase (PostgreSQL, Auth, Storage, RLS), deployed on Vercel *(source repo is private)*.
+
 ## 🛠️ Tech Stack
 
 <p>
