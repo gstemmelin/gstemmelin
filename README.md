@@ -37,8 +37,6 @@ Two compass bars for your HUD, both with waypoints, elevation arrows and an auto
 
 <br>
 
-<a href="https://www.curseforge.com/minecraft/mc-mods/skyrim-compass"><img src="assets/skyrim-compass.png" width="100%" alt="Skyrim Compass: a compass bar with colored waypoints"></a>
-
 ## FUSION
 
 <a href="https://fusion-clo.vercel.app/"><img src="assets/fusion.png" width="100%" alt="FUSION streetwear clothing"></a>
