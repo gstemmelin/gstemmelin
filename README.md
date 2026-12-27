@@ -26,6 +26,12 @@ This profile collects the projects I publish as open source.
 
 ## FUSION — Streetwear Clothing
 
+<a href="https://fusion-clo.vercel.app/">
+  <img src="./fusion_banner.png" width="100%" alt="FUSION — Streetwear Clothing" />
+</a>
+
+<br />
+
 [![Visit FUSION](https://img.shields.io/badge/FUSION-Streetwear_Catalog-0A0A0A?style=for-the-badge&logo=vercel&logoColor=F2F0EA&labelColor=D13B2E)](https://fusion-clo.vercel.app/) [![Instagram @fusion.1nd](https://img.shields.io/badge/@fusion.1nd-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/fusion.1nd/)
 
 > **Streetwear clothing & limited drops — catalog-only editorial web.**
