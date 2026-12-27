@@ -20,7 +20,7 @@ Two compass bars for your HUD, both with waypoints, elevation arrows and an auto
 <a href="https://github.com/gstemmelin/EldenCraft-Compass"><img src="assets/eldencraft-compass.png" width="100%" alt="EldenCraft Compass"></a>
 
 <p>
-  <a href="https://github.com/gstemmelin/EldenCraft-Compass/releases"><img src="" alt="Download from the releases page"></a>
+  <a href="https://github.com/gstemmelin/EldenCraft-Compass/releases"><img src="https://img.shields.io/badge/download-releases-C9A24B?style=flat-square&logo=github&logoColor=white" alt="Download from the releases page"></a>
   <img src="https://img.shields.io/badge/Minecraft-1.20.1%20%7C%201.21.1%20%7C%2026.2-3A3A3A?style=flat-square" alt="Minecraft 1.20.1, 1.21.1 and 26.2">
   <img src="https://img.shields.io/badge/Fabric%20%7C%20NeoForge%20%7C%20Forge-3A3A3A?style=flat-square" alt="Fabric, NeoForge and Forge">
   <a href="https://github.com/gstemmelin/EldenCraft-Compass/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-3A3A3A?style=flat-square" alt="MIT license"></a>
@@ -36,6 +36,35 @@ Two compass bars for your HUD, both with waypoints, elevation arrows and an auto
 </p>
 
 <br>
+
+<a href="https://www.curseforge.com/minecraft/mc-mods/skyrim-compass"><img src="assets/skyrim-compass.png" width="100%" alt="Skyrim Compass: a compass bar with colored waypoints"></a>
+
+<p>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/skyrim-compass/files"><img src="https://img.shields.io/badge/download-v1.0.0-8E96A6?style=flat-square" alt="Download version 1.0.0"></a>
+  <img src="https://img.shields.io/badge/Minecraft-26.2-3A3A3A?style=flat-square" alt="Minecraft 26.2">
+  <img src="https://img.shields.io/badge/Fabric-3A3A3A?style=flat-square" alt="Fabric">
+  <img src="https://img.shields.io/badge/license-MIT-3A3A3A?style=flat-square" alt="MIT license">
+</p>
+
+**[Skyrim Compass](https://www.curseforge.com/minecraft/mc-mods/skyrim-compass)** is inspired by *The Elder Scrolls V: Skyrim*. Waypoints take any color you type in, and you drag the bar with the mouse to place it.
+
+<p>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/skyrim-demo-still.jpg">
+    <img src="assets/skyrim-demo.webp" width="100%" alt="Skyrim Compass in game: the bar pointing at a pink house, then at a green star, then the editor that moves and resizes it.">
+  </picture>
+</p>
+
+### Which one should I install?
+
+| | EldenCraft Compass | Skyrim Compass |
+|---|---|---|
+| **Minecraft** | 1.20.1, 1.21.1, 26.2 | 26.2 |
+| **Loader** | Fabric, NeoForge, Forge | Fabric |
+| **Look** | 3 themes: Gold, Gray, Dark | 3 marker styles, custom bar colors |
+| **Waypoint icons** | 16, plus your own PNGs | 8 |
+| **Waypoint colors** | Theme color or 8 tints | Any hex color |
+| **Also needs** | Fabric API (on Fabric) | Fabric API, YACL |
 
 ## FUSION
 
