@@ -46,25 +46,6 @@ Two compass bars for your HUD, both with waypoints, elevation arrows and an auto
   <img src="https://img.shields.io/badge/license-MIT-3A3A3A?style=flat-square" alt="MIT license">
 </p>
 
-**[Skyrim Compass](https://www.curseforge.com/minecraft/mc-mods/skyrim-compass)** is inspired by *The Elder Scrolls V: Skyrim*. Waypoints take any color you type in, and you drag the bar with the mouse to place it.
-
-<p>
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/skyrim-demo-still.jpg">
-    <img src="assets/skyrim-demo.webp" width="100%" alt="Skyrim Compass in game: the bar pointing at a pink house, then at a green star, then the editor that moves and resizes it.">
-  </picture>
-</p>
-
-### Which one should I install?
-
-| | EldenCraft Compass | Skyrim Compass |
-|---|---|---|
-| **Minecraft** | 1.20.1, 1.21.1, 26.2 | 26.2 |
-| **Loader** | Fabric, NeoForge, Forge | Fabric |
-| **Look** | 3 themes: Gold, Gray, Dark | 3 marker styles, custom bar colors |
-| **Waypoint icons** | 16, plus your own PNGs | 8 |
-| **Waypoint colors** | Theme color or 8 tints | Any hex color |
-| **Also needs** | Fabric API (on Fabric) | Fabric API, YACL |
 
 ## FUSION
 
